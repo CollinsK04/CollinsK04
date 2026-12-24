@@ -5,7 +5,7 @@
 
 - 📫 How to reach me **Kelseymcollins04@gmail.com**
 
-- 📄 Know about my experiences: Resume **file:///C:/Users/collinsk/OneDrive%20-%20Milwaukee%20School%20of%20Engineering/Desktop/KelseyCollins_Resume.pdf**
+- 📄 Know about my experiences: [Resume](./KelseyCollins_Resume.pdf)
 
 - ⚡ Fun fact **I have a pet rabbit name Panini**
 
