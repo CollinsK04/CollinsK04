@@ -5,7 +5,7 @@
 
 - 📫 How to reach me **Kelseymcollins04@gmail.com**
 
-- 📄 Know about my experiences: [Resume](./KelseyCollins_Resume.pdf)
+- 📄 Know about my experiences: [Resume](./Kelsey_Collins_Resume.pdf)
 
 - ⚡ Fun fact **I have a pet rabbit name Panini**
 
